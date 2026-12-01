@@ -4509,6 +4509,31 @@
       ]
     },
     {
+      "path": "OS/Linux/arch/ryoku/niri/07-RESOLUTION/CLAVIER/verrouillage-maj-chiffres.md",
+      "kind": "fiche",
+      "title": "Verr. Maj. et chiffres sur un clavier AZERTY",
+      "summary": "sous Ryoku et Niri avec la disposition française, l'option XKB `caps:digits_row` permet de saisir les chiffres de la rangée supérieure avec Verr. Maj. activé tout en conservant les raccourcis habituels.",
+      "status": "résolu, fonctionnement confirmé par l’utilisateur le 1er décembre 2026",
+      "date": "2026-11-25",
+      "scope_note": "Arch Linux, Ryoku, Niri, clavier AZERTY français",
+      "os": "Linux",
+      "family": "arch",
+      "scopes": [
+        "ryoku",
+        "niri"
+      ],
+      "rubric": "07-RESOLUTION",
+      "category": "CLAVIER",
+      "tags": [
+        "linux",
+        "arch",
+        "ryoku",
+        "niri",
+        "resolution",
+        "clavier"
+      ]
+    },
+    {
       "path": "OS/Linux/arch/ryoku/niri/07-RESOLUTION/README.md",
       "kind": "guide",
       "title": "Résolutions — Niri sous Ryoku",
