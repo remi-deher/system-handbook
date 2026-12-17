@@ -5,6 +5,7 @@ Configurations de référence et adaptations sélectionnées ; chiffrer les donn
 ## Fiches
 
 - [Rotation automatique de l’écran — Niri](rotation-automatique.md) — rotation par accéléromètre et paires de fenêtres pleine largeur en portrait.
+- [Gestes sur écran tactile](gestes-ecran-tactile.md) — balayages à 3 et 4 doigts, comme au pavé tactile.
 
 ## Où chercher
 
